@@ -27,19 +27,18 @@ hypertension-risk-analytics/
 
 ## How to run
 
-```bash
-python -m venv .venv
-# Windows: .venv\Scripts\activate     macOS/Linux: source .venv/bin/activate
-pip install -r requirements.txt
+Requires Python 3.10 or newer and Git.
 
-# Notebook
-jupyter notebook notebooks/hypertension_eda.ipynb
+```
+git clone https://github.com/anindotonay/hypertension-risk-analytics_final.git
+cd hypertension-risk-analytics_final
+pip install -r requirements.txt
 
 # App (run from the project root)
 streamlit run app/streamlit_app.py
 ```
 
-Requires Python 3.10 or newer.
+The app opens at `http://localhost:8501`.
 
 ## Key decisions
 
